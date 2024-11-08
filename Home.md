@@ -1,4 +1,4 @@
-# Welcome to the API-Users-RIKA-WIN23 wiki!
+## Welcome to the API-Users-RIKA-WIN23 wiki!
 
 **This is a rest API built with Microsoft Identity with the intent of serving client applications with services relating to users being able to register and login to account as well as providing functionality for safely retrieving data from the different user tables.**
 
