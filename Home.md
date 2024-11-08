@@ -4,7 +4,7 @@
 
 ***
 
-### Security
+## Security
 
 The API utilizes a number of different security measures to prevent unauthorized access as well as increasing data integrity by determining who can edit different users data.
 * **APIKey**: Makes sure only request that supply the correct API key via authorization headers can access the endpoints.
@@ -13,7 +13,7 @@ The API utilizes a number of different security measures to prevent unauthorized
 
 ***
 
-### Controllers
+## Controllers
 
 In its current state the API contains multiple controllers serving the client with user data from different tables.
 The list below represents eachcontroller, and within them are different endpoints.
@@ -25,7 +25,7 @@ The list below represents eachcontroller, and within them are different endpoint
 
 ***
 
-### Swagger
+## Swagger
 
 The API uses swagger as an easy way to test functionality.
 There are however limits to what can be tested with swagger. Because of the security measures mentioned above only the endpoints HttpPostAsync({apiurl}/api/Account) and HttpPostAsync({apiurl}/api/Auth). these represent, in order, the SignUp and SignIn endpoints.
