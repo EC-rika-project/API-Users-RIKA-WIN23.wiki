@@ -6,7 +6,8 @@ The AuthController contains the endpoints:
 
 **SignIn**
 
-SignIn takes in a SignInDto as seen below: 
+SignIn takes in a SignInDto as seen below:
+
 ![Screenshot 2024-11-08 092302](https://github.com/user-attachments/assets/a7cdbf38-bcc2-48bd-9838-dbea61ffcfb7)
 
 1. Upon having ModelState validated, a method is called with SignInDto as an argument to Sign the submitted email in with the SignInManager from Microsoft.Identitiy.
