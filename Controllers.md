@@ -1,6 +1,4 @@
-# Controllers
-
-### Auth
+## Auth
 
 The AuthController contains the endpoints:
 
