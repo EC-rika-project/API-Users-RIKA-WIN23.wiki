@@ -13,7 +13,7 @@ The API utilizes a number of different security measures to prevent unauthorized
 
 ***
 
-## Controllers
+## [Controllers](https://github.com/EC-rika-project/API-Users-RIKA-WIN23.wiki.git)
 
 In its current state the API contains multiple controllers serving the client with user data from different tables.
 The list below represents eachcontroller, and within them are different endpoints.
